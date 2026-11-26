@@ -2,7 +2,7 @@
 
 ChatGPT를 잘 쓰는 것과 LLM으로 서비스를 만드는 것은 다릅니다. 이 저장소는 LLM이 어떻게 만들어졌는지 이해하고, 내 PC에서 오픈소스 LLM을 돌려 보고, 프롬프트 엔지니어링과 LangChain으로 LLM 앱을 만드는 과정을 실습합니다.
 
-유튜브 강의: **LLM 실전 활용: 원리를 알고 제대로 쓰는 법** 재생목록 (링크 추가 예정)
+유튜브 강의: [LLM 실전 활용: 원리를 알고 제대로 쓰는 법](https://www.youtube.com/playlist?list=PLTb2xXbCQTOk)
 
 ## 구성
 
